@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "King of Fighters '98, The - Dream Match Never Ends",
+    "id": "SLPM-86201",
+    "boot_exe": "SLPM_862.01"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Japan",
+    "players": 2
+  },
+  "rom_identity": {
+    "cue_name": "King of Fighters '98, The - Dream Match Never Ends (Japan).cue",
+    "bin_name": "King of Fighters '98, The - Dream Match Never Ends (Japan) (Track 1).bin",
+    "track_counts": [
+      2
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 244422192,
+      "md5": "8b3cca3b8e5a3490e31629eb2839af86",
+      "sha1": "4c6e804425cef0ed11e9170a2435c537febadb57",
+      "crc32": "ac0fea1b"
+    },
+    "disc_fp": "25a85541effe5c6bb321329c920fe44da7c9bd1f1eab9b478d5e7a30953056b8"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x8007B598",
+    "text_size": "0x000DE000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 1157,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

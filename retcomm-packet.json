@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "king-of-fighters-98-the-dream-match-never-ends-psx",
+  "name": "King of Fighters '98, The - Dream Match Never Ends",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "king-of-fighters-98-the-dream-match-never-ends-recomp",
+  "rom_identity": {
+    "crc32": [
+      "ac0fea1b"
+    ],
+    "md5": [
+      "8b3cca3b8e5a3490e31629eb2839af86"
+    ],
+    "sha1": [
+      "4c6e804425cef0ed11e9170a2435c537febadb57"
+    ],
+    "disc_serials": [
+      "SLPM-86201"
+    ],
+    "sizes": [
+      244422192
+    ],
+    "filenames": [
+      "King of Fighters '98, The - Dream Match Never Ends (Japan).cue",
+      "King of Fighters '98, The - Dream Match Never Ends (Japan) (Track 1).bin"
+    ],
+    "track_counts": [
+      2
+    ],
+    "disc_fps": [
+      "25a85541effe5c6bb321329c920fe44da7c9bd1f1eab9b478d5e7a30953056b8"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH5500.BIN",
+    "profile": "SCPH5500",
+    "crc32": [
+      "ff3eeb8c"
+    ],
+    "md5": [
+      "8dd7d5296a650fac7319bce665a6a53c"
+    ],
+    "sha1": [
+      "b05def971d8ec59f346f2d9ac21fb742e3eb6917"
+    ],
+    "sha256": [
+      "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5500.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/king-of-fighters-98-the-dream-match-never-ends-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "king-of-fighters-98-the-dream-match-never-ends-*-windows-x64.zip",
+      "linux-x64": "king-of-fighters-98-the-dream-match-never-ends-*-linux-x64.zip",
+      "macos-arm64": "king-of-fighters-98-the-dream-match-never-ends-*-macos-arm64.zip",
+      "macos-x64": "king-of-fighters-98-the-dream-match-never-ends-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "king_of_fighters_98_the_dream_match_never_ends.exe",
+    "linux": "king_of_fighters_98_the_dream_match_never_ends",
+    "macos": "king_of_fighters_98_the_dream_match_never_ends"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/king-of-fighters-98-the-dream-match-never-ends-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

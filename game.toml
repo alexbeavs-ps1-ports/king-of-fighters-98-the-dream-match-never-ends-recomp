@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "King of Fighters '98, The - Dream Match Never Ends"
+id = "SLPM-86201"
+players = 2
+exe = "disc/SLPM_862.01"
+disc = "disc/King of Fighters '98, The - Dream Match Never Ends (Japan).cue"
+discs = ["disc/King of Fighters '98, The - Dream Match Never Ends (Japan).cue"]
+disc_serials = ["SLPM-86201"]
+load_address = "0x80010000"
+entry_pc = "0x8007B598"
+text_size = "0x000DE000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "King of Fighters '98, The - Dream Match Never Ends (Japan) (Track 1).bin"
+cue_name = "King of Fighters '98, The - Dream Match Never Ends (Japan).cue"
+boot_exe = "SLPM_862.01"
+known_sizes = [244422192]
+known_md5 = [
+  "8b3cca3b8e5a3490e31629eb2839af86",
+]
+known_sha1 = [
+  "4c6e804425cef0ed11e9170a2435c537febadb57",
+]
+known_crc32 = [
+  "ac0fea1b",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5500.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "King of Fighters '98, The - Dream Match Never Ends Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 2
+required_disc_fp = "25a85541effe5c6bb321329c920fe44da7c9bd1f1eab9b478d5e7a30953056b8"
